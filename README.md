@@ -1,8 +1,8 @@
-# 👋 Hi, I'm Mohamed Latif!
+# 👋 Hi, I'm Mohamed Latif
 
-\<h3 align="center">🤖 AI & Machine Learning Engineer | 💻 Developer | 🎥 Tech Content Creator\</h3>
 
-\<p align="center">   \<a href="[https://www.youtube.com/@mohamedlatif_ai](https://www.youtube.com/@mohamedlatif_ai)">     \<img src="[https://img.shields.io/badge/YouTube-Subscribe-red?style=for-the-badge&logo=youtube&logoColor=white](https://img.shields.io/badge/YouTube-Subscribe-red?style=for-the-badge\&logo=youtube\&logoColor=white)" />   \</a>   \<a href="[https://www.linkedin.com/in/mohamed-latif-a402a8380](https://www.linkedin.com/in/mohamed-latif-a402a8380)">     \<img src="[https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge\&logo=linkedin\&logoColor=white)" />   \</a>   \<a href="[https://github.com/mohamedlatif29](https://github.com/mohamedlatif29)">     \<img src="[https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge\&logo=github\&logoColor=white)" />   \</a> \</p>
+AI & Machine Learning Engineer | 💻 Developer | 🎥 Tech Content Creator\</h3>
+
 
 ---
 
