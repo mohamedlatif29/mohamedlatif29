@@ -1,42 +1,16 @@
+# 👋 Hi, I'm Mohamed Latif | محمد لطيف
 
-<h1 align="center">
-  Hi 👋, I'm Mohamed Latif
-  <br/>
-  محمد لطيف
-</h1>
+\<h3 align="center">🤖 AI & Machine Learning Engineer | 💻 Developer | 🎥 Tech Content Creator\</h3>
 
-<h3 align="center">
-  🤖 AI & Machine Learning Engineer
-  <br/>
-  💻 Developer | 🎥 Tech Content Creator
-</h3>
+\<p align="center">   \<a href="mailto\:mohamedlatif29.ai\@gmail.com">     \<img src="[https://img.shields.io/badge/Email-Contact_Me-D14836?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-Contact_Me-D14836?style=for-the-badge\&logo=gmail\&logoColor=white)" />   \</a>   \<a href="[https://www.youtube.com/@mohamedlatif_ai](https://www.youtube.com/@mohamedlatif_ai)">     \<img src="[https://img.shields.io/badge/YouTube-Subscribe-red?style=for-the-badge&logo=youtube&logoColor=white](https://img.shields.io/badge/YouTube-Subscribe-red?style=for-the-badge\&logo=youtube\&logoColor=white)" />   \</a>   \<a href="[https://www.linkedin.com/in/mohamed-latif-a402a8380](https://www.linkedin.com/in/mohamed-latif-a402a8380)">     \<img src="[https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge\&logo=linkedin\&logoColor=white)" />   \</a>   \<a href="[https://github.com/mohamedlatif29](https://github.com/mohamedlatif29)">     \<img src="[https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge\&logo=github\&logoColor=white)" />   \</a> \</p>
 
-<p align="center">
-  Passionate about AI, Programming, and Technology.
-  <br/>
-  Sharing knowledge, AI tools, scholarships, and learning opportunities.
-</p>
+## 🛠️ Programming Languages
 
-<p align="center">
-  <a href="https://github.com/mohamedlatif29">
-    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" width="35" alt="GitHub"/>
-  </a>
-  &nbsp;
-  <a href="https://www.linkedin.com/in/mohamed-latif-a402a8380">
-    <img src="https://cdn.jsdelivr.net/npm/simple-icons@v11/icons/linkedin.svg" width="35" alt="LinkedIn"/>
-  </a>
-  &nbsp;
-  <a href="https://www.youtube.com/@mohamedlatif_ai">
-    <img src="https://cdn.simpleicons.org/youtube/FF0000" width="35" alt="YouTube"/>
-  </a>
-  &nbsp;
-  <a href="https://www.instagram.com/mohamed_latif.29">
-    <img src="https://cdn.simpleicons.org/instagram/E4405F" width="35" alt="Instagram"/>
-  </a>
-  &nbsp;
-  <a href="https://www.tiktok.com/@mohamedlatif_ai">
-    <img src="https://cdn.simpleicons.org/tiktok/000000" width="35" alt="TikTok"/>
-  </a>
-</p>
+\<p>
+&#x20; \<img src="[https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white](https://img.shields.io/badge/Python-3776AB?style=for-the-badge\&logo=python\&logoColor=white)" />
+&#x20; \<img src="[https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white](https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge\&logo=cplusplus\&logoColor=white)" />
+\</p>
 
----
+## 🌐 Connect With Me
+
+\<p align="center">   \<a href="mailto\:mohamedlatif29.ai\@gmail.com">     \<img src="[https://cdn.simpleicons.org/gmail/EA4335](https://cdn.simpleicons.org/gmail/EA4335)" width="32" alt="Email" />   \</a>   \<a href="[https://github.com/mohamedlatif29](https://github.com/mohamedlatif29)">     \<img src="[https://cdn.simpleicons.org/github/181717](https://cdn.simpleicons.org/github/181717)" width="32" alt="GitHub" />   \</a>   \<a href="[https://www.linkedin.com/in/mohamed-latif-a402a8380](https://www.linkedin.com/in/mohamed-latif-a402a8380)">     \<img src="[https://cdn.simpleicons.org/linkedin/0A66C2](https://cdn.simpleicons.org/linkedin/0A66C2)" width="32" alt="LinkedIn" />   \</a>   \<a href="[https://www.youtube.com/@mohamedlatif_ai](https://www.youtube.com/@mohamedlatif_ai)">     \<img src="[https://cdn.simpleicons.org/youtube/FF0000](https://cdn.simpleicons.org/youtube/FF0000)" width="32" alt="YouTube" />   \</a>   \<a href="[https://www.instagram.com/mohamed_latif.29](https://www.instagram.com/mohamed_latif.29)">     \<img src="[https://cdn.simpleicons.org/instagram/E4405F](https://cdn.simpleicons.org/instagram/E4405F)" width="32" alt="Instagram" />   \</a>   \<a href="[https://www.tiktok.com/@mohamedlatif_ai](https://www.tiktok.com/@mohamedlatif_ai)">     \<img src="[https://cdn.simpleicons.org/tiktok/000000](https://cdn.simpleicons.org/tiktok/000000)" width="32" alt="TikTok" />   \</a> \</p>
